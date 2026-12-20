@@ -1,0 +1,25 @@
+body {
+    text-align: center;
+    background-color: lightblue;
+    font-family: Arial;
+    padding: 30px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+input {
+    padding: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+li {
+    margin: 15px;
+}
